@@ -4,7 +4,7 @@ import Header from "../Header"
 export default function FAQ() {
   const samplePdfs = (
     <a
-      href="https://host-result-pdfs.vercel.app/"
+      href="https://resultpdf.vercel.app/"
       className="text-primary-500 underline"
       target="_blank"
     >
